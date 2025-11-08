@@ -1,0 +1,60 @@
+body{
+  background-color : lightblue ;
+  text-align : center;
+  padding : 20px;
+  font-family : Arial, Helvetica, sans-serif;
+  font-size : 35px;
+  font-weight: bolder;
+  color : rgb(3, 133, 90);
+  background-image: url('C:/Users/User/Pictures/Screenshots/Screenshot 2025-11-08 230739.png');
+}
+#outer{
+  height : 130%;
+  width : 90%;
+  background-color : white;
+  padding : 7px;
+  margin-left : 40px;
+}
+#d1{
+  text-align : right;
+  background-color : rgb(160, 255, 247);
+  margin-right  : 7px;
+  height : 7.35%;
+  width  : 100%;
+  text-align : right ;
+}
+#d2{
+  border : solid 6px darkolivegreen;
+  margin-top:7px;
+  margin-right : 7px;
+  background-color : rgb(160, 255, 247);
+  height : 30%;
+  width : 29.5%;
+  float : left ;
+}
+#d3{
+    border : solid 6px rgb(86, 123, 22);
+float : right;
+text-align : left;
+  margin-left : 2px;
+  padding : 5px;
+  margin-top:7px;
+  background-color : rgb(160, 255, 247);
+  height : 40%;
+  width : 66.2%;
+}
+#d4{
+  padding : 5px;
+   border : solid 6px rgb(124, 129, 117);
+  margin-top:7px;
+  background-color : rgb(160, 255, 247);
+  height : 38%;
+  width : 69.2%;
+  float:right;
+}
+#bullets li::marker{
+color : black;
+}
+#bullets li{
+color :gray;
+}
